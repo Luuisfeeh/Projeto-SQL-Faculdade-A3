@@ -55,7 +55,7 @@ sqlite3 estacionamento.db < sql/03-consultas.sql
 
 ![DER conceitual](docs/01-conceitual/der_conceitual.png)
 
-<!-- Decisões em que as regras eram omissas: [docs/decisoes.md](docs/decisoes.md).
+ Decisões em que as regras eram omissas: [docs/decisoes.md](docs/decisoes.md).
 
 ## Estrutura do repositório
 
@@ -70,5 +70,5 @@ tools/  gerar_resultados.py
 
 - SQLite e DB Browser for SQLite (criação, população e consultas)
 - Graphviz (diagramas conceitual e lógico; os arquivos `.dot` são os arquivos do projeto dos diagramas)
-- Python 3 (`sqlite3`) para verificar os requisitos e gerar os resultados comentados -->
+- Python 3 (`sqlite3`) para verificar os requisitos e gerar os resultados comentados
 
